@@ -1,25 +1,17 @@
-/* =====================================================================
-   PORTAFOLIO — Laura Valentina Romero Loaiza
-   Hoja de estilos separada del HTML (buena práctica profesional).
-   ===================================================================== */
 
-/* =====================================================================
-   TOKENS — un solo lugar para colores, tipografías y sombras.
-   Cambia esto y cambia todo el sitio de forma consistente.
-   ===================================================================== */
 :root{
-  --bg:        #0c1220;   /* navy profundo, igual familia que el logo */
-  --bg-alt:    #121a2c;   /* fondo de tarjetas, un tono más claro */
+  --bg:        #0c1220;   
+  --bg-alt:    #121a2c;   
   --surface:   rgba(243,236,224,.045);
   --surface-2: rgba(243,236,224,.08);
-  --border:    rgba(201,162,75,.18);  /* borde con tinte dorado, no gris puro */
-  --text:      #f3ede0;   /* crema cálido, no blanco puro */
-  --text-dim:  #a8a08e;   /* gris cálido para texto secundario */
-  --accent:    #c9a24b;   /* dorado — el color firma del logo */
-  --accent-2:  #f3ede0;   /* crema, para contraste sobre fondo oscuro */
-  --display: 'Playfair Display', serif;   /* titulares elegantes con serifa */
-  --script: 'Dancing Script', cursive;    /* el toque manuscrito, como "Laura" en el logo */
-  --mono: 'Poppins', sans-serif;          /* etiquetas / labels, con letter-spacing */
+  --border:    rgba(201,162,75,.18);  
+  --text:      #f3ede0;   
+  --text-dim:  #a8a08e;   
+  --accent:    #c9a24b;   
+  --accent-2:  #f3ede0;   
+  --display: 'Playfair Display', serif;   
+  --script: 'Dancing Script', cursive;    
+  --mono: 'Poppins', sans-serif;          
   --glow: 0 0 40px rgba(201,162,75,.18);
 }
 
@@ -28,14 +20,14 @@
 html{ scroll-behavior:smooth; }
 
 body{
-  background:transparent; /* el fondo real ahora lo da el <video> fijo */
+  background:transparent; 
   color:var(--text);
-  font-family:var(--mono); /* Poppins: para párrafos, más legible que una serif decorativa */
+  font-family:var(--mono); 
   line-height:1.7;
   overflow-x:hidden;
 }
 
-/* Playfair Display (serif elegante) solo para títulos, igual que "ROMERO" en el logo */
+
 h1, h2, h3{
   font-family:var(--display);
 }
@@ -60,9 +52,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   outline-offset:3px;
 }
 
-/* =====================================================================
-   NAV
-   ===================================================================== */
+
 nav{
   position:fixed; top:0; width:100%; z-index:200;
   display:flex; justify-content:space-between; align-items:center;
@@ -229,7 +219,7 @@ section{ max-width:1080px; margin:0 auto; padding:6rem 5% 4rem; position:relativ
 .pill-row{ display:flex; gap:.4rem; flex-wrap:wrap; }
 .pill{ font-family:var(--mono); font-size:.68rem; background:rgba(201,162,75,.12); color:var(--accent); padding:.2rem .55rem; border-radius:5px; letter-spacing:.03em; }
 
-/* --- Experiencia: línea de tiempo tipo "trayectoria orbital" --- */
+/* --- Experienci --- */
 .timeline{ position:relative; padding-left:2rem; }
 .timeline::before{ content:""; position:absolute; left:5px; top:6px; bottom:6px; width:1px; background:var(--border); }
 .timeline-item{ position:relative; padding-bottom:2.2rem; }
