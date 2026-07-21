@@ -269,7 +269,7 @@ footer a{ color:var(--accent-2); text-decoration:none; }
 
 @media (max-width: 760px){
   .about-grid, .contact-wrap{ grid-template-columns:1fr; }
-  .about-photo{ order:-1; aspect-ratio:16/9; }
+  .about-photo{ order:-1; aspect-ratio:4/5; max-height:60vh; }
   .floating-planet{ width:45vw; top:4%; right:4%; opacity:.6; }
   .nav-links{ display:none; } /* en un proyecto real: reemplazar por menú hamburguesa */
 }

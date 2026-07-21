@@ -1,11 +1,3 @@
-/* =====================================================================
-   PORTAFOLIO — Laura Valentina Romero Loaiza
-   JavaScript separado del HTML (buena práctica profesional).
-   ===================================================================== */
-
-// 1. Resalta el link del menú según la sección visible en pantalla.
-//    IntersectionObserver detecta cuándo una sección entra en el viewport,
-//    sin tener que calcular la posición del scroll a mano.
 const sections = document.querySelectorAll('section[id]');
 const navLinks = document.querySelectorAll('.nav-links a');
 
@@ -43,13 +35,11 @@ form.addEventListener('submit', function (event) {
     return;
   }
 
-  // Deshabilitamos el botón mientras se envía, para evitar doble clic
   const boton = form.querySelector('button[type="submit"]');
   boton.disabled = true;
   status.textContent = 'Enviando...';
 
-  // Llamada real a tu API de Spring Boot.
-  // fetch() devuelve una Promise: por eso usamos .then() encadenado.
+
   fetch('http://localhost:8080/api/contacto', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -57,7 +47,6 @@ form.addEventListener('submit', function (event) {
   })
     .then(response => {
       if (!response.ok) {
-        // Si Spring respondió 400 (validación fallida) u otro error
         throw new Error('El servidor respondió con un error');
       }
       return response.json();
@@ -67,7 +56,6 @@ form.addEventListener('submit', function (event) {
       form.reset();
     })
     .catch(error => {
-      // Esto se dispara si el backend no está corriendo, o hay error de red/CORS
       status.textContent = '⚠ No se pudo enviar. ¿Está corriendo el backend?';
       console.error(error);
     })
